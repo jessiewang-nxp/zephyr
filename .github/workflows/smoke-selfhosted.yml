@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Who am I
-        shell: pwsh
+        shell: powershell
         run: |
           whoami
           hostname
