@@ -1,0 +1,16 @@
+name: smoke-selfhosted
+on:
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    runs-on: self-hosted
+    steps:
+      - uses: actions/checkout@v4
+      - name: Who am I
+        shell: pwsh
+        run: |
+          whoami
+          hostname
+          python --version
+          git --version
