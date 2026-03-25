@@ -8,9 +8,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Who am I
-        shell: powershell
+        shell: cmd
         run: |
-          whoami
-          hostname
-          python --version
-          git --version
+          powershell -NoProfile -ExecutionPolicy Bypass -Command "whoami; hostname; python --version; git --version"
